@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Para mi pastelito ❤️</title>
+    <link rel="icon" type="image/x-icon" href="Love_files/icon.png">
+    <meta name="language" content="es-ES">
+    <meta name="title" content="title">
+    <link type="text/css" rel="stylesheet" href="./Love_files/default.css">
+    <script type="text/javascript" src="./Love_files/jquery.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-parser.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-jit.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-builderbase.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-async.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-async-powerpack.min.js"></script>
+    <script type="text/javascript" src="./Love_files/functions.js" charset="utf-8"></script>
+    <script type="text/javascript" src="./Love_files/love.js" charset="utf-8"></script>
+    <style>
+        #darkModeToggle {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 1000;
+            padding: 10px;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.3);
+            border: 1px solid #ccc;
+            border-radius: 50%;
+            font-size: 20px;
+            transition: all 0.3s ease;
+        }
+        #darkModeToggle:hover {
+            background: rgba(255, 255, 255, 0.6);
+            transform: scale(1.1);
+        }
+        body.dark-mode {
+            background: #1a1a1a !important;
+            color: #e0e0e0 !important;
+        }
+        body.dark-mode #clock-box, body.dark-mode #clock-box a, body.dark-mode #text {
+            color: #e0e0e0 !important;
+        }
+        body.dark-mode #darkModeToggle {
+            background: rgba(0, 0, 0, 0.5);
+            border-color: #444;
+            color: #fff;
+        }
+        #bgPhoto {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("Foto Pareja.jpeg") no-repeat center center;
+            background-size: cover;
+            opacity: 0;
+            z-index: -1;
+            transition: opacity 15s linear;
+            transition-delay: 10s;
+            pointer-events: none;
+        }
+        body.dark-mode #bgPhoto {
+            opacity: 0.3;
+        }
+        body:not(.dark-mode) #bgPhoto {
+            transition: opacity 0.5s ease;
+            transition-delay: 0s;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="bgPhoto"></div>
+    <audio id="myAudio" src="Audio.m4a"></audio>
+    <button id="darkModeToggle" title="Cambiar tema">🌙</button>
+    <div id="main">
+        <div id="error">
+            Tu navegador que estás usando no es compatible con el contenido que se va a mostrar. 
+            Por favor, usa Google (<a href="http://www.google.cn/chrome/intl/zh-CN/landing_chrome.html?hl=zh-CN&brand=CHMI">Chrome</a>) 
+            o Firefox (<a href="http://firefox.com.cn/download/">Firefox</a>)~
+        </div>
+
+        <div id="wrap">
+            <div id="text">
+                <div id="code">
+                    <span class="say">Para mi pastelito ❤️</span><br><br>
+                    <span class="say">Cada momento contigo es un regalo que atesoro profundamente.</span><br><br>
+                    <span class="say">Gracias por ser tú, por tu amor incondicional y por hacerme sentir tan especial.</span><br><br>
+                    <span class="say"><span class="space"></span> — Te amo!</span>
+                </div>
+            </div>
+            <div id="clock-box">
+                <a>Mi amor</a>
+                <a>por ti</a> comenzó hace...
+                <div id="clock"></div>
+            </div>
+
+            <canvas id="canvas" width="1100" height="680"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+
+</html>
